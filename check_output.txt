@@ -1,0 +1,88 @@
+=== 1. Nullity-Rank Lemma (exact Q) ===
+{
+  "cases_checked": 5,
+  "exact_equality_all": true
+}
+=== 2. Certified flint.arb Constants & Zolotarev Identities ===
+{
+  "C_Zol": "[0.26402680277610817031 +/- 3.21e-21]",
+  "c_low": "[0.14046098554536575282 +/- 2.13e-21]",
+  "ratio_C_Zol_to_1_6": "[1.58416081665665 +/- 9.79e-16]",
+  "ratio_C_Zol_to_c_low": "[1.87971629097557 +/- 7.63e-16]",
+  "integral_check_err": 7.399890705000339e-34,
+  "max_eq9_err": 2.5619908933069415e-51,
+  "max_k1_err": 4.195758864242397e-47,
+  "zolo_pairs_checked": 12,
+  "eta_1_50": "[0.4282764264 +/- 4.16e-11]",
+  "eta_1_200": "[0.1333711636 +/- 2.45e-11]",
+  "h2_second_deriv_half": "[1.54517744448 +/- 4.38e-13]"
+}
+=== 3. Exact Rational k=1 Sharpness Family (L=4) ===
+{
+  "exact_rational_cases": [
+    {
+      "s": 2,
+      "delta": "1/4",
+      "sigma": "3/10",
+      "t": "2/3"
+    },
+    {
+      "s": 3,
+      "delta": "1/9",
+      "sigma": "2/5",
+      "t": "3/8"
+    },
+    {
+      "s": 5,
+      "delta": "1/25",
+      "sigma": "6/13",
+      "t": "5/24"
+    },
+    {
+      "s": 10,
+      "delta": "1/100",
+      "sigma": "99/202",
+      "t": "10/99"
+    },
+    {
+      "s": 100,
+      "delta": "1/10000",
+      "sigma": "9999/20002",
+      "t": "100/9999"
+    }
+  ]
+}
+=== 4. Model Suite Verification ===
+Models checked: 28, all bounds passed: True
+Open uniform XX Dirichlet formula max error: 2.108e-14
+Max S / ub_sum across suite: 0.781887
+  dimer_XX_wk_L128_d0.2      n=128 b=1 maj=False D/M=0.201372 S=0.306983 ub_sum=1.108731 ub_log4=1.482296 S/ub=0.2769
+  dimer_XX_st_L128_d0.2      n=128 b=1 maj=False D/M=0.201372 S=0.713644 ub_sum=1.108731 ub_log4=1.482296 S/ub=0.6437
+  dimer_XX_wk_L256_d0.05     n=256 b=1 maj=False D/M=0.051274 S=0.646797 ub_sum=1.503413 ub_log4=1.843478 S/ub=0.4302
+  dimer_XX_st_L256_d0.05     n=256 b=1 maj=False D/M=0.051274 S=0.816099 ub_sum=1.503413 ub_log4=1.843478 S/ub=0.5428
+  dimer_XX_wk_L512_d0.01     n=512 b=1 maj=False D/M=0.011267 S=0.973485 ub_sum=1.903319 ub_log4=2.243558 S/ub=0.5115
+  dimer_XX_st_L512_d0.01     n=512 b=1 maj=False D/M=0.011267 S=1.023408 ub_sum=1.903319 ub_log4=2.243558 S/ub=0.5377
+  uniform_XX_m16             n= 32 b=1 maj=False D/M=0.047798 S=0.846819 ub_sum=1.522390 ub_log4=1.862009 S/ub=0.5562
+  uniform_XX_m64             n=128 b=1 maj=False D/M=0.012180 S=1.091654 ub_sum=1.883041 ub_log4=2.222985 S/ub=0.5797
+  uniform_XX_m128            n=256 b=1 maj=False D/M=0.006112 S=1.209561 ub_sum=2.061997 ub_log4=2.405023 S/ub=0.5866
+  folded_dimer_p10_d0.05     n= 40 b=2 maj=False D/M=0.050000 S=1.201064 ub_sum=3.020447 ub_log4=3.700239 S/ub=0.3976
+  folded_dimer_p11_d0.05     n= 44 b=2 maj=False D/M=0.050000 S=1.575609 ub_sum=3.020447 ub_log4=3.700239 S/ub=0.5216
+  folded_dimer_p40_d0.05     n=160 b=2 maj=False D/M=0.050000 S=1.293270 ub_sum=3.020447 ub_log4=3.700239 S/ub=0.4282
+  folded_dimer_p41_d0.05     n=164 b=2 maj=False D/M=0.050000 S=1.631955 ub_sum=3.020447 ub_log4=3.700239 S/ub=0.5403
+  rainbow_h0.05_L120         n=120 b=1 maj=False D/M=0.002195 S=1.412333 ub_sum=2.327153 ub_log4=2.675477 S/ub=0.6069
+  rainbow_h0.1_L120          n=120 b=1 maj=False D/M=0.000212 S=1.823144 ub_sum=2.944287 ub_log4=3.292077 S/ub=0.6192
+  disordered_nc_0            n= 80 b=1 maj=False D/M=0.046530 S=0.077471 ub_sum=1.529644 ub_log4=1.869113 S/ub=0.0506
+  disordered_nc_1            n= 80 b=1 maj=False D/M=0.000809 S=0.245872 ub_sum=2.589423 ub_log4=2.938834 S/ub=0.0950
+  disordered_nc_2            n= 80 b=1 maj=False D/M=0.006246 S=0.709236 ub_sum=2.056386 ub_log4=2.399301 S/ub=0.3449
+  SSH_ring_edgemode_cut      n= 80 b=2 maj=False D/M=0.250000 S=1.411657 ub_sum=2.081507 ub_log4=2.850370 S/ub=0.6782
+  complex_k2_R2_canonical    n= 80 b=4 maj=False D/M=0.024227 S=0.379872 ub_sum=6.812675 ub_log4=8.165706 S/ub=0.0558
+  TFIM_inhom_4site_maj       n=  8 b=1 maj=True  D/M=0.283404 S=0.213716 ub_sum=0.500452 ub_log4=0.696036 S/ub=0.4270
+  TFIM_inhom_L120_maj        n=240 b=1 maj=True  D/M=0.099872 S=0.252749 ub_sum=0.659093 ub_log4=0.833724 S/ub=0.3835
+  Kitaev_inhom_L60_maj       n=120 b=2 maj=True  D/M=0.143648 S=0.082476 ub_sum=1.211842 ub_log4=1.571481 S/ub=0.0681
+  Kitaev_near_crit_L60_maj   n=120 b=2 maj=True  D/M=0.035980 S=0.211243 ub_sum=1.598501 ub_log4=1.936997 S/ub=0.1322
+  chiral_L4_t0.1979          n=  4 b=1 maj=False D/M=0.036368 S=1.247618 ub_sum=1.595650 ub_log4=1.934171 S/ub=0.7819
+  chiral_L6_ex               n=  6 b=1 maj=False D/M=0.000326 S=1.941753 ub_sum=2.830555 ub_log4=3.178995 S/ub=0.6860
+  chiral_L4_t0.10            n=  4 b=1 maj=False D/M=0.009805 S=1.347582 ub_sum=1.939453 ub_log4=2.280257 S/ub=0.6948
+  dimer_XX_3copy_L120        n=360 b=3 maj=False D/M=0.036585 S=2.268586 ub_sum=4.782185 ub_log4=5.797794 S/ub=0.4744
+Folded periodic dimerized XX checks: [{"p": 10, "frob2": 0.32080551888926706, "rhs": 0.28345526385280007, "S": 1.2010636434526023}, {"p": 11, "frob2": 0.5322258051964848, "rhs": 0.48656339514019203, "S": 1.5756087393522722}, {"p": 40, "frob2": 0.34891579370412396, "rhs": 0.3463889416091342, "S": 1.293269859924096}, {"p": 41, "frob2": 0.5436926038683952, "rhs": 0.541056460562956, "S": 1.631954715534083}]
+SUMMARY_JSON: {"pc": "PC-1454", "status": "PASS", "nullity_cases": 5, "C_Zol": "[0.26402680277610817031 +/- 3.21e-21]", "c_low": "[0.14046098554536575282 +/- 2.13e-21]", "ratio_C_Zol_to_1_6": "[1.58416081665665 +/- 9.79e-16]", "ratio_C_Zol_to_c_low": "[1.87971629097557 +/- 7.63e-16]", "zolo_pairs_checked": 12, "k1_exact_cases": 5, "models_checked": 28, "max_S_over_ub_sum": 0.781887, "dirichlet_max_err": 2.107949231833217e-14, "tfim_4site_mb_match": true}
